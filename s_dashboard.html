@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+    <style>
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f8fafc;
+            display: flex;
+            min-height: 100vh;
+            color: #2c3e50;
+        }
+
+        
+        .sidebar {
+            width: 250px;
+            background: linear-gradient(180deg, #2c3e50, #34495e);
+            color: #fff;
+            height: 100vh;
+            padding: 25px 15px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 4px 0 10px rgba(0,0,0,0.1);
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 35px;
+            letter-spacing: 1px;
+            color: #f1c40f;
+        }
+
+        .nav-links {
+            flex: 1;
+        }
+
+        .sidebar a {
+            display: block;
+            color: #ecf0f1;
+            text-decoration: none;
+            padding: 12px 15px;
+            margin: 8px 0;
+            border-radius: 8px;
+            font-size: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .sidebar a:hover {
+            background-color: #1abc9c;
+            transform: translateX(4px);
+        }
+
+        .sidebar a span {
+            margin-left: 8px;
+        }
+
+        .logout-link {
+            background-color: #e74c3c;
+            text-align: center;
+        }
+
+        .logout-link:hover {
+            background-color: #c0392b;
+        }
+
+        
+        .main-content {
+            margin-left: 270px;
+            padding: 40px;
+            flex: 1;
+            background: #fdfdfd;
+            border-left: 1px solid #e0e0e0;
+            animation: fadeIn 0.8s ease-in-out;
+        }
+
+        .main-content h1 {
+            font-size: 28px;
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+
+        .main-content p {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        
+        .content-box {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            margin-top: 20px;
+        }
+
+        .content-box h2 {
+            margin-top: 0;
+            color: #2a4d7a;
+        }
+
+        
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: linear-gradient(90deg, #3498db, #2980b9);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: linear-gradient(90deg, #2980b9, #3498db);
+            transform: translateY(-2px);
+        }
+
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+                flex-direction: row;
+                justify-content: space-around;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 20px;
+            }
+
+            .content-box {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+    <div class="sidebar">
+        <div>
+            <h2>🎓 Student Panel</h2>
+            <div class="nav-links">
+                <a href="s_dashboard.html">🏠 <span>Dashboard</span></a>
+                <a href="view_attendance.php">📅 <span>View Attendance</span></a>
+                <a href="apply_leave.php">✉️ <span>Apply for Leave</span></a>
+                <a href="student_leave_status.php">✉️ <span>Leave Status</span></a>
+                <a href="s_profile.php">👤 <span>Profile</span></a>
+            </div>
+        </div>
+        <a class="nav-link logout-link" href="s_logout.php">🚪 <span>Logout</span></a>
+    </div>
+
+        <div class="main-content">
+        <h1>Welcome, Student 👋</h1>
+
+        <div class="content-box">
+            <h2>Hello, Student!</h2>
+            <p>Use the sidebar to navigate between your attendance, profile, and leave applications.</p>
+        </div>
+    </div>
+
+</body>
+</html>

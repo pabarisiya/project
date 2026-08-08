@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance</title>
+    <style>
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: linear-gradient(135deg, #74ebd5, #acb6e5, #ffecd2, #fcb69f);
+            background-size: 300% 300%;
+            animation: gradientShift 10s ease infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        
+        .shape {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.15);
+            animation: float 8s infinite ease-in-out;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .shape1 { width: 150px; height: 150px; top: 10%; left: 5%; }
+        .shape2 { width: 100px; height: 100px; bottom: 15%; right: 10%; animation-delay: 2s; }
+        .shape3 { width: 80px; height: 80px; top: 70%; left: 40%; animation-delay: 4s; }
+
+      
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(15px);
+            text-align: center;
+            max-width: 420px;
+            width: 100%;
+            animation: fadeIn 1s ease forwards;
+        }
+
+        
+        h1 {
+            color: #004d40;
+            font-size: 30px;
+            margin-bottom: 35px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        
+        button {
+            background: linear-gradient(90deg, #00897b, #43cea2);
+            color: white;
+            padding: 14px 35px;
+            margin: 12px 0;
+            border: none;
+            border-radius: 30px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            font-weight: bold;
+        }
+        button:hover {
+            background: linear-gradient(90deg, #43cea2, #00897b);
+            box-shadow: 0 0 15px rgba(67, 206, 162, 0.8);
+            transform: translateY(-3px);
+        }
+    </style>
+</head>
+<body>
+
+ 
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="shape shape3"></div>
+
+    
+    <div class="container">
+        <h1><u>Student Attendance</u></h1>
+        <button onclick="location.href='s_register.php'">Students</button>
+        <button onclick="location.href='f_register.php'">Faculty</button>
+        <button onclick="location.href='admin_login.php'">Admin</button>
+    </div>
+
+</body>
+</html>
